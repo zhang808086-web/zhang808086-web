@@ -1,12 +1,11 @@
-<p align="center">
-  <img src="assets/night-observatory.png" alt="A radio telescope beneath the Milky Way over a dark mountain ridge" width="100%">
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/observatory-still.webp">
+  <img src="assets/observatory-live.webp" width="100%" alt="Yixi Zhang · 张奕希 · Computer Science, Sun Yat-sen University, class of 2028. A radio observatory beneath a moving night sky.">
+</picture>
 
-# Yixi Zhang · 张奕希
+I build AI agents, developer tools, and reproducible evaluations.
 
-Computer Science undergraduate at Sun Yat-sen University, class of 2028. I build AI agents, developer tools, and reproducible evaluations.
-
-中山大学计算机科学与技术本科生。这里汇集了我的智能体研究、开源工具和软件工程项目。
+这里汇集了我的智能体研究、开源工具和软件工程项目。
 
 ## Selected projects
 
@@ -20,4 +19,3 @@ Computer Science undergraduate at Sun Yat-sen University, class of 2028. I build
 </p>
 
 [Browse repositories](https://github.com/zhang808086-web?tab=repositories) · [View activity](https://github.com/zhang808086-web?tab=overview#contribution-activity)
-

@@ -3,16 +3,9 @@
   <img src="assets/observatory-animation.webp" width="100%" alt="Yixi Zhang · 张奕希 · Computer Science, Sun Yat-sen University, class of 2028. A radio observatory beneath a moving night sky.">
 </picture>
 
-## About me
+I build AI agents, developer tools, and reproducible evaluations.
 
-I’m a computer science undergraduate at Sun Yat-sen University. I research how GUI agents learn and recover from failures, and build open-source tools, from a debate coach that resumes interrupted sessions to a desktop reminder you can control through MCP.
-
-<details>
-<summary>中文简介</summary>
-
-我在中山大学读计算机科学与技术，研究 GUI 智能体的蒸馏、评测与失败恢复。课余做开源开发，包括支持断点续练的辩论教练 DebateLab，以及可以通过 MCP 创建任务的桌面提醒工具 DDL Reminder。
-
-</details>
+这里汇集了我的智能体研究、开源工具和软件工程项目。
 
 ## Selected projects
 
